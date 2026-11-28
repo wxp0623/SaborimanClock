@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SaborimanClock</string>
+    <string name="battery_level">バッテリー %1$d%%</string>
+    <string name="battery_charging">充電中 %1$d%%</string>
+    <string name="select_background">背景を選択</string>
+    <string name="clear_background">背景を削除</string>
+</resources>
